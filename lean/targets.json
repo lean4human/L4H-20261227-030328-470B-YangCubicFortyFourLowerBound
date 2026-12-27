@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda",
-      "source": {
-        "revision": "7e71ae89926bb39c807a2c196eaee59139773880",
-        "path": "README.md",
-        "sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
-        "authors": [
-          "Zhining Yang"
-        ],
-        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, the first comparison in the comment, concerning forty-four points.",
-        "prior_credit": "Zhining Yang reports this search bound in the first comment of OEIS A393931. It appears in revision fourteen."
-      },
       "reading": {
         "en": {
           "statement": "For every integer $k$ with $1\\le k\\le 10^6$, the set $P_k$ does not have exactly $44$ elements.",
@@ -35,7 +23,43 @@
           "title": "前一百万个正系数中排除四十四个整点的情形",
           "value": "核验从一到一百万的每个正系数都无法恰好给出四十四个点，包含上界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The coefficient lies between one and one million inclusive. No restriction on the size of the integer coordinates is added.",
+        "correspondence": {
+          "conclusion": "No coefficient in the indicated interval realizes exactly forty-four points.",
+          "correspondence": "A first occurrence beyond the cutoff excludes every occurrence up to and including the cutoff. Conversely any occurrence in that finite interval has a first one there. This records the exclusion without requiring existence at a later coefficient. The negated predicate is exact finite cardinality, so larger counts remain possible.",
+          "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+          "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+          "reviewer": "site-review-N3yi8f_rNZxRpBGUrAHaISa8zgolXJEuDxtWgeI3cLE",
+          "scope": "The coefficient lies between one and one million inclusive. No restriction on the size of the integer coordinates is added.",
+          "source_statement": "For every integer $k$ with $1\\le k\\le 10^6$, the set $P_k$ does not have exactly $44$ elements."
+        },
+        "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+        "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+        "evidence": {
+          "audit_sha256": "dbd84df653ea9639cc4825da7cacc40ce6a2042a389d139adf411e2aa8760c03",
+          "owner_pull_request": 1,
+          "proposal_sha256": "d0dfd67b04e75743ccb8488e183685556ecbaebcec482986e9ea50f6cdaacbc4"
+        },
+        "nonvacuity": "The coefficient interval includes one and has a million integer choices. The pair with first coordinate zero and second coordinate one belongs to every point set.",
+        "preparer": "site-publication-7e71ae89926bb39c807a2c196eaee59139773880",
+        "reviewer": "site-review-N3yi8f_rNZxRpBGUrAHaISa8zgolXJEuDxtWgeI3cLE",
+        "source_sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
+        "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda"
+      },
+      "source": {
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, the first comparison in the comment, concerning forty-four points.",
+        "path": "README.md",
+        "prior_credit": "Zhining Yang reports this search bound in the first comment of OEIS A393931. It appears in revision fourteen.",
+        "revision": "7e71ae89926bb39c807a2c196eaee59139773880",
+        "sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b"
+      },
+      "state": "ready",
+      "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda"
     }
   }
 }
