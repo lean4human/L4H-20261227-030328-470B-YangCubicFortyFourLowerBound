@@ -9,5 +9,33 @@
   "harness_revision": "2013bfc6f06d0a547d796402183209880f496026",
   "repository": "lean4human/L4H-20261227-030328-470B-YangCubicFortyFourLowerBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda",
+      "source": {
+        "revision": "7e71ae89926bb39c807a2c196eaee59139773880",
+        "path": "README.md",
+        "sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
+        "authors": [
+          "Zhining Yang"
+        ],
+        "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, the first comparison in the comment, concerning forty-four points.",
+        "prior_credit": "Zhining Yang reports this search bound in the first comment of OEIS A393931. It appears in revision fourteen."
+      },
+      "reading": {
+        "en": {
+          "statement": "For every integer $k$ with $1\\le k\\le 10^6$, the set $P_k$ does not have exactly $44$ elements.",
+          "title": "Ruling out forty-four integral points through one million coefficients",
+          "value": "Check the exclusion for every positive coefficient through one million, including the endpoint."
+        },
+        "zh": {
+          "statement": "对每个满足 $1\\le k\\le 10^6$ 的整数 $k$，集合 $P_k$ 的元素个数都不等于 $44$。",
+          "title": "前一百万个正系数中排除四十四个整点的情形",
+          "value": "核验从一到一百万的每个正系数都无法恰好给出四十四个点，包含上界。"
+        }
+      }
+    }
+  }
 }
