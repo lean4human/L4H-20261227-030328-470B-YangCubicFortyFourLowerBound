@@ -1,0 +1,109 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "clause": "pairs",
+      "conclusion": "The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The finite set consists of ordered pairs of integers, so negative abscissas can appear and repeated solutions cannot increase the cardinality.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "clause": "count",
+      "conclusion": "The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The cardinality is an equality to the prescribed count. It cannot be proved by finding only that many points without excluding every other solution.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "clause": "complete",
+      "conclusion": "The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The membership biconditional ranges over both coordinates in the full integers and includes every solution. The target has no search window or numerical height cutoff.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "clause": "ordinate",
+      "conclusion": "The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The ordinate is at least zero, so the pair with first coordinate one and second coordinate zero for coefficient two is included. For a positive ordinate, its negative is excluded.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "clause": "equation",
+      "conclusion": "The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The equation has leading cubic term, subtracts the coefficient times the abscissa, and adds one. The natural coefficient is cast to integers before multiplication.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "clause": "positive",
+      "conclusion": "The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The chosen coefficient is strictly positive and the comparisons at smaller coefficients likewise start at one. The formal predicate excludes zero even if that curve has points.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "clause": "range",
+      "conclusion": "Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. Every natural coefficient at least one and at most one million is included. Strict exclusion below the endpoint would not match the reported bound.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "A zero ordinate is retained. This occurs at coefficient two and abscissa one. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "clause": "exclusion",
+      "conclusion": "The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "definitions": "The definition uses integer coordinate pairs, with each ordered pair counted once. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "dependencies": "This clause uses the exact point condition in the named edition and the compiled frozen target. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "hypotheses": "I checked the frozen ordinate, equation and positivity premises wherever this clause invokes them. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "nonvacuity": "The pair with abscissa zero and ordinate one exists for each coefficient. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+      "quantifiers": "The source domain is the full integer plane for coordinates and positive integer coefficients. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "scope_and_credit": "The location and mathematical statement agree with the frozen Yang edition. The conclusion rules out an exact count of forty-four. It does not assert an upper bound of forty-three points at each coefficient.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "d0dfd67b04e75743ccb8488e183685556ecbaebcec482986e9ea50f6cdaacbc4",
+  "repository": "lean4human/L4H-20261227-030328-470B-YangCubicFortyFourLowerBound",
+  "reviewer_operation": "site-review-N3yi8f_rNZxRpBGUrAHaISa8zgolXJEuDxtWgeI3cLE",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I checked every supplied clause, the bilingual point and coefficient statements, the exact frozen Lean, the original position and the cutoffs. The source reports the counts and the conjecture independently. Line six rules out exactly forty-four points for positive coefficients through one million. The Lean statement includes the endpoint and has no claim of an attained count beyond it. The attached computation in the source only scans through one hundred, so the bound remains a separate source assertion.",
+  "source_digest": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
+  "target_id": "proposition"
+}
