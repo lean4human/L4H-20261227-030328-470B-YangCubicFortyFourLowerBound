@@ -1,0 +1,117 @@
+{
+  "clauses": [
+    {
+      "excerpt": "integer solutions",
+      "id": "pairs",
+      "lean_fragment": "∃ S : Finset (ℤ × ℤ)",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "count",
+      "lean_fragment": "S.card = n",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "exactly n integer solutions",
+      "id": "complete",
+      "lean_fragment": "∀ x y : ℤ, (x, y) ∈ S ↔",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y >= 0",
+      "id": "ordinate",
+      "lean_fragment": "0 ≤ y",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "y^2 = x^3 - k*x + 1",
+      "id": "equation",
+      "lean_fragment": "y ^ 2 = x ^ 3 - (k : ℤ) * x + 1",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "positive integer k",
+      "id": "positive",
+      "lean_fragment": "0 < k",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(44) > 10^6",
+      "id": "range",
+      "lean_fragment": "k ≤ 10 ^ 6",
+      "source": "README.md"
+    },
+    {
+      "excerpt": "a(44) > 10^6",
+      "id": "exclusion",
+      "lean_fragment": "¬ yangExactCount k 44",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-7e71ae89926bb39c807a2c196eaee59139773880",
+  "reading": {
+    "en": {
+      "contribution": "Check the exclusion for every positive coefficient through one million, including the endpoint.",
+      "credit": "Zhining Yang reports this search bound in the first comment of OEIS A393931. It appears in revision fourteen.",
+      "motivation": "The consecutive table stops at forty-three, yet Yang reports minima for several larger counts. The first gap is a question about a whole range of coefficients.",
+      "statement": "For every integer $k$ with $1\\le k\\le 10^6$, the set $P_k$ does not have exactly $44$ elements.",
+      "title": "Ruling out forty-four integral points through one million coefficients"
+    },
+    "zh": {
+      "contribution": "核验从一到一百万的每个正系数都无法恰好给出四十四个点，包含上界。",
+      "credit": "Zhining Yang 在 OEIS A393931 第十四版的第一条评论中报告了这一搜索下界。",
+      "motivation": "数表在第四十三项之后中断，Yang 却已列出几个更大点数的最小系数。首次空缺涉及一整段系数。",
+      "statement": "对每个满足 $1\\le k\\le 10^6$ 的整数 $k$，集合 $P_k$ 的元素个数都不等于 $44$。",
+      "title": "前一百万个正系数中排除四十四个整点的情形"
+    }
+  },
+  "repository": "lean4human/L4H-20261227-030328-470B-YangCubicFortyFourLowerBound",
+  "review_scope": {
+    "boundary_cases": "The coefficient lies between one and one million inclusive. No restriction on the size of the integer coordinates is added.",
+    "correspondence": {
+      "conclusion": "No coefficient in the indicated interval realizes exactly forty-four points.",
+      "correspondence": "A first occurrence beyond the cutoff excludes every occurrence up to and including the cutoff. Conversely any occurrence in that finite interval has a first one there. This records the exclusion without requiring existence at a later coefficient. The negated predicate is exact finite cardinality, so larger counts remain possible.",
+      "definitions": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+      "hypotheses": "For a positive integer $k$, let\n$$P_k=\\{(x,y)\\in\\mathbb Z^2:y\\ge0,\\ y^2=x^3-kx+1\\}.$$\nCount distinct ordered pairs, including points with $y=0$. For an integer $n\\ge1$, write $a(n)$ for the least positive $k$ with exactly $n$ points in $P_k$, when such a $k$ exists.",
+      "reviewer": "site-review-N3yi8f_rNZxRpBGUrAHaISa8zgolXJEuDxtWgeI3cLE",
+      "scope": "The coefficient lies between one and one million inclusive. No restriction on the size of the integer coordinates is added.",
+      "source_statement": "For every integer $k$ with $1\\le k\\le 10^6$, the set $P_k$ does not have exactly $44$ elements."
+    },
+    "dependencies": "Integers, natural numbers, powers, primality, products, finite sets, cardinality, list indexing and order.",
+    "domains": "The coefficient is a positive natural number. The abscissa is any integer. The ordinate is an integer at least zero. An exact point count means a finite set of distinct pairs of the stated cardinality containing every solution and no other pair.",
+    "nonvacuity": "The coefficient interval includes one and has a million integer choices. The pair with first coordinate zero and second coordinate one belongs to every point set.",
+    "preparer": "site-publication-7e71ae89926bb39c807a2c196eaee59139773880",
+    "reviewer": "site-review-N3yi8f_rNZxRpBGUrAHaISa8zgolXJEuDxtWgeI3cLE",
+    "source_sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
+    "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Zhining Yang"
+    ],
+    "locator": "Zhining Yang, OEIS A393931, revision eighteen, lines five and six, the first comparison in the comment, concerning forty-four points.",
+    "path": "README.md",
+    "prior_credit": "Zhining Yang reports this search bound in the first comment of OEIS A393931. It appears in revision fourteen.",
+    "revision": "7e71ae89926bb39c807a2c196eaee59139773880",
+    "sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b"
+  },
+  "source_digest": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b",
+  "sources": {
+    "README.md": {
+      "sha256": "d35d99efb771354df61a0051e4a3cdf41b8391bf2e6de106be0357758c5a0a5b"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib.Data.Finset.Card\nimport Mathlib.Data.Int.Basic\nimport Mathlib.Data.Nat.Prime.Defs\n\ndef yangExactCount (k n : ℕ) : Prop :=\n  ∃ S : Finset (ℤ × ℤ), S.card = n ∧\n    ∀ x y : ℤ, (x, y) ∈ S ↔ 0 ≤ y ∧ y ^ 2 = x ^ 3 - (k : ℤ) * x + 1\n\ndef wishpool_target_prop : Prop :=\n  ∀ k : ℕ, 0 < k → k ≤ 10 ^ 6 → ¬ yangExactCount k 44\n",
+    "state": "preparing",
+    "target_digest": "927e6e2df7fa0eef3835ab5eea94e3eeb631df4999aa97b784845326c9113eda"
+  },
+  "target_id": "proposition"
+}
